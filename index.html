@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Terminal - n8n ChatBot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrix-bg"></canvas>
+
+    <div id="boot-screen" class="boot-screen">
+        <div class="boot-text">
+            <div class="typing-text">INITIALIZING MATRIX INTERFACE...</div>
+            <div class="typing-text" data-delay="1500">CONNECTING TO n8n NEURAL NETWORK...</div>
+            <div class="typing-text" data-delay="3000">ESTABLISHING SECURE CONNECTION...</div>
+            <div class="typing-text" data-delay="4500">SYSTEM READY</div>
+        </div>
+    </div>
+
+    <div id="terminal-container" class="terminal-container hidden">
+        <div class="terminal-header">
+            <div class="terminal-title">MATRIX TERMINAL v3.0 - n8n ChatBot Interface</div>
+            <div class="terminal-controls">
+                <span class="control minimize">-</span>
+                <span class="control maximize">□</span>
+                <span class="control close">×</span>
+            </div>
+        </div>
+
+        <div class="terminal-body">
+            <div id="chat-messages" class="chat-messages">
+                <div class="system-message">
+                    <span class="timestamp">[00:00:00]</span>
+                    <span class="prompt">SYSTEM:</span>
+                    <span class="message">Welcome to the Matrix Terminal. Type your message to begin...</span>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <span class="input-prompt">&gt;</span>
+                <input type="text" id="chat-input" class="chat-input" placeholder="Enter your message..." autocomplete="off">
+                <span class="cursor-blink">|</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="scan-lines"></div>
+
+    <script src="matrix-bg.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
